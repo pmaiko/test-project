@@ -1,0 +1,6 @@
+services:
+  test-node:
+    build: .
+    container_name: test-node
+    ports:
+      - "3000:3000"
